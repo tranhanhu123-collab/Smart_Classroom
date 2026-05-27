@@ -1,0 +1,6 @@
+dependencies:
+  
+  esp-idf-lib/dht: "^1.2.0"
+  esp-idf-lib/i2cdev: "^2.1.1"
+  esp-idf-lib/bh1750: "^1.1.7"
+  idf: ">=5.0"

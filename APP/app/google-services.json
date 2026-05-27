@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "87043560928",
+    "firebase_url": "https://aiotclassroom-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aiotclassroom",
+    "storage_bucket": "aiotclassroom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87043560928:android:79f0724931ab60cc928785",
+        "android_client_info": {
+          "package_name": "com.example.aiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaVjEcKNCUp7Z73r_PoRD3Jh-O9jXLsTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
